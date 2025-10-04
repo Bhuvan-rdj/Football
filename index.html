@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penalty Shootout Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>⚽ Penalty Shootout ⚽</h1>
+            <div class="score-display">
+                <span>Score: <span id="score">0</span></span>
+                <span>Shots: <span id="shots">0</span></span>
+            </div>
+        </header>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas" width="800" height="500"></canvas>
+            
+            <div class="game-controls">
+                <div class="power-meter-container">
+                    <label for="powerSlider">Shot Power:</label>
+                    <input type="range" id="powerSlider" min="1" max="100" value="50">
+                    <span id="powerValue">50%</span>
+                </div>
+                
+                <div class="direction-buttons">
+                    <button id="shootLeft" class="direction-btn">← Shoot Left</button>
+                    <button id="shootCenter" class="direction-btn">↑ Shoot Center</button>
+                    <button id="shootRight" class="direction-btn">→ Shoot Right</button>
+                </div>
+                
+                <button id="resetGame" class="reset-btn">New Game</button>
+            </div>
+        </div>
+        
+        <div class="game-info">
+            <p>Choose your shot direction and power, then click to shoot!</p>
+            <p>The goalkeeper will randomly dive left, right, or stay center.</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
